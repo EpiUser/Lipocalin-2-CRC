@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T12:20:00Z",
+  "_captured_run_id": "r_a4a6038685004426ab031652672431ec",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: OUTTABLE dataset written to NumSum",
+    "NOTE: Read 2 rows from NumSum.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

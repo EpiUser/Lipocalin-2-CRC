@@ -1,0 +1,4 @@
+
+  Obs       Parameter         EST_CI    Prob
+    1  LIPOCALIN2_LOG  7,417 (. - .)   0.031
+

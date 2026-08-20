@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_controlquartiles",
+  "source_file": "Analysis macros.sas",
+  "source_blob_sha": "8ff4e6d88d2f38bf30de467db784c81e026c6d42",
+  "source_commit": "c6a4fce40ef7013697053c302ae765859ff46936",
+  "notes": "controlQuartiles macro copied verbatim -- splits the cohort into control-group quartiles of a biomarker and labels every subject with their quartile and its control median, exactly as Table 2_Quartile characteristics.sas calls it. Original caller imports a proprietary EPIC cohort CSV; this bundle substitutes a 16-row inline mock case-control cohort (CACO status, a lipocalin2_ngml-style biomarker) with the same variable names Table 2 uses."
+}

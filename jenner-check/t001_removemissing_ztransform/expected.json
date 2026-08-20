@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T12:15:00Z",
+  "_captured_run_id": "r_300e913617e04ce1afe870ff05caba75",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: Read 14 rows from cohort_mock.",
+    "NOTE: Read 13 rows from cohort_mock.",
+    "NOTE: Standardized 13 rows, 1 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

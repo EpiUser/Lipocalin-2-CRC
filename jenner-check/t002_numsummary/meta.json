@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_numsummary",
+  "source_file": "Study population summary macros.sas",
+  "source_blob_sha": "ba5443fbf2c9224b42531835ad2c160ddec7f6c5",
+  "source_commit": "c6a4fce40ef7013697053c302ae765859ff46936",
+  "notes": "NumSummary macro copied verbatim -- the numeric half of the PopulationSummary table built by Table 1_Study population summary.sas. Original caller imports a proprietary EPIC cohort CSV from a local path; this bundle substitutes a 10-row inline mock cohort with two continuous covariates (age_blood, bmi_adj), containing only the variables passed to NumSummary so the call matches the macro's documented VarNames contract."
+}

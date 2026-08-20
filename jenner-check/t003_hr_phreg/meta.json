@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hr_phreg",
+  "source_file": "Analysis macros.sas",
+  "source_blob_sha": "8ff4e6d88d2f38bf30de467db784c81e026c6d42",
+  "source_commit": "c6a4fce40ef7013697053c302ae765859ff46936",
+  "notes": "HR_Phreg (+ isBlank helper) copied verbatim -- the weighted Cox proportional-hazards macro that Table 3_Linear association by sex.sas calls to estimate hazard ratios for lipocalin 2 and CRC. Original caller imports a proprietary EPIC cohort CSV; this bundle substitutes a 15-row inline mock case-control cohort (event time, CACO status, a biomarker, an age covariate), called unweighted/unstratified. The biomarker variable is declared uppercase (LIPOCALIN2_LOG) so it matches &var's case exactly in the macro's own case-sensitive WHERE Parameter=\"&var\" filter."
+}
