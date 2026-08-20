@@ -1,0 +1,12 @@
+   Spearman Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+            lipocalin2_ngml
+--------  --------
+Crp_CLRT_05   0.96364
+            <.0001
+   Partial Correlation Coefficients (controlling for Age_blood, Sex), N = 10
+          Prob > |r| under H0: Rho=0
+            lipocalin2_ngml
+--------  --------
+Crp_CLRT_05   0.97592
+            <.0001

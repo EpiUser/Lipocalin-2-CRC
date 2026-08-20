@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_removeadditionalcontrols",
+  "source_file": "Data preparation macros.sas",
+  "source_blob_sha": "e986d6d18f066854d256225e3088f46e3b00240d",
+  "source_commit": "c6a4fce40ef7013697053c302ae765859ff46936",
+  "notes": "RemoveAdditionalControls macro copied verbatim -- part of the case-control matching cleanup pipeline in 1a_Data preparation.sas, trimming 3-member matched sets down to the standard 1:1 case-control pairing. Original caller works on a proprietary EPIC cohort extract; this bundle substitutes a 10-row inline mock matched cohort across 4 casesets (two of which carry an extra control) with the same variable names the source pipeline uses."
+}

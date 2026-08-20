@@ -1,0 +1,57 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohort_mock
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote cohort_mock (16 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset percentiles has 1 observations and 3 variables.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from percentiles.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Quartiles: 39.45 47 56.6
+NOTE: DATA cohort_mock
+
+
+NOTE: Read 16 rows from cohort_mock.
+NOTE: Wrote cohort_mock (16 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset Out_medians has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _NULL_
+
+
+NOTE: Read 5 rows from Out_medians.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cohort_mock
+
+
+NOTE: Read 16 rows from cohort_mock.
+NOTE: Wrote cohort_mock (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DELETE datasets=percentiles
+
+NOTE: Deleting PERCENTILES (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC DELETE datasets=Out_medians
+
+NOTE: Deleting OUT_MEDIANS (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC PRINT data=cohort_mock
+
+NOTE: PROC PRINT completed: 16 observations printed, 4 variables

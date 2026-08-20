@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_lipocalin_correlations",
+  "source_file": "Lipocalin 2 correlations.sas",
+  "source_blob_sha": "ce5a915ef0f0ce0b33c00146a899ca221cf54532",
+  "source_commit": "c6a4fce40ef7013697053c302ae765859ff46936",
+  "notes": "SpearmanList macro + its %SpearmanList call copied verbatim -- the study's partial-Spearman-correlation check between lipocalin 2 and other biomarkers, adjusted for age and sex. Original script imports a proprietary EPIC extract from C:\\Lipo_data.csv; this bundle substitutes a 14-row inline mock cohort (CACO, lipocalin2_ngml, a second biomarker, Age_blood, Sex) with the same variable names, restricted to controls exactly as the source script does."
+}
